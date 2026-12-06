@@ -1,7 +1,9 @@
 # Tugas — Laporan PDF Daftar Siswa
 
-**Nama:** Nichola Matthew Hutabarat
-**NRP:** 5025251231 
+**Nama:** Nichola Matthew HutabaraT
+
+**NRP:** 5025251231
+
 **Kelas:** B
 
 ## Form dan alur penggunaan

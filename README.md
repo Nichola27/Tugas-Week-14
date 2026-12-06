@@ -64,6 +64,7 @@ Jalankan `database.sql` di MySQL. Tabel `siswa` memiliki kolom `nim` sebagai pri
 **Teknologi yang diusulkan:** PHP, MySQL, HTML, CSS, dan JavaScript.
 
 ## Dokumentasi
+<img width="1142" height="922" alt="image" src="https://github.com/user-attachments/assets/2586c55b-2584-4e20-94ae-136945ab1f7c" />
 
 <img width="1917" height="995" alt="image" src="https://github.com/user-attachments/assets/917bee8c-fcde-4b29-8632-408984c0fa1d" />
 

@@ -65,4 +65,5 @@ Jalankan `database.sql` di MySQL. Tabel `siswa` memiliki kolom `nim` sebagai pri
 
 ## Dokumentasi
 
-Tambahkan tangkapan layar halaman daftar siswa dan contoh hasil PDF di bagian ini sebelum mengumpulkan tugas.
+<img width="1917" height="995" alt="image" src="https://github.com/user-attachments/assets/917bee8c-fcde-4b29-8632-408984c0fa1d" />
+
